@@ -1,0 +1,23 @@
+# SIE — unified dependencies for CPU & RAM and GPU modules
+# Install from repo root: pip install -r requirements.txt
+
+# --- CPU & RAM module ---
+psutil
+py-cpuinfo
+requests
+fastapi
+uvicorn[standard]
+
+# --- Shared (both modules) ---
+numpy>=1.21.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+matplotlib
+streamlit>=1.33.0
+joblib>=1.2.0
+
+# --- GPU module (gpu_sie) ---
+pynvml>=11.5.0
+torch>=2.0.0
+streamlit-autorefresh>=0.0.1
+plotly>=5.14.0
